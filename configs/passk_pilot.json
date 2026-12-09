@@ -1,0 +1,16 @@
+{
+  "purpose": "20-question pipeline pilot; not a capability-boundary measurement",
+  "model_path": "models/Qwen2.5-Math-1.5B",
+  "dataset_split": "test",
+  "questions": 20,
+  "selection_seed": 42,
+  "sampling_seed": 20261209,
+  "samples_per_question": 8,
+  "generation_batch_size": 8,
+  "max_new_tokens": 512,
+  "temperature": 0.9,
+  "top_p": 1.0,
+  "top_k": 50,
+  "prompt_template": "Problem: {problem}\nSolution: Solve the problem and put the final answer in \\boxed{{}}.\n",
+  "output_dir": "results/passk_pilot_20x8_seed42"
+}

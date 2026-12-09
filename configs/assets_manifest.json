@@ -1,0 +1,206 @@
+[
+  {
+    "repo": "Qwen/Qwen2.5-Math-1.5B",
+    "type": "model",
+    "revision": "4a83ca6e4526a4f2da3aa259ec36c259f66b2ab2",
+    "destination": "models/Qwen2.5-Math-1.5B",
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size": 1519,
+        "blob_id": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+        "sha256": null
+      },
+      {
+        "name": "LICENSE",
+        "size": 11343,
+        "blob_id": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab",
+        "sha256": null
+      },
+      {
+        "name": "README.md",
+        "size": 3426,
+        "blob_id": "383bf56af4a5ac00e1f0cf45d1e1695b88bcb7fb",
+        "sha256": null
+      },
+      {
+        "name": "config.json",
+        "size": 676,
+        "blob_id": "4089193025c90df86a4097eddb145d3deae51f30",
+        "sha256": null
+      },
+      {
+        "name": "generation_config.json",
+        "size": 138,
+        "blob_id": "cbbb3133034e192527e5321b4c679154e4819ab8",
+        "sha256": null
+      },
+      {
+        "name": "merges.txt",
+        "size": 1671839,
+        "blob_id": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+        "sha256": null
+      },
+      {
+        "name": "model.safetensors",
+        "size": 3087467144,
+        "blob_id": "d5c185390558dd0203b06cf7f97bbc184b939381",
+        "sha256": "f7aa8d665ab44d3b461bed742fe93cdcedc15d2e31e50dc372c126e6f720857b"
+      },
+      {
+        "name": "tokenizer.json",
+        "size": 7031645,
+        "blob_id": "443909a61d429dff23010e5bddd28ff530edda00",
+        "sha256": null
+      },
+      {
+        "name": "tokenizer_config.json",
+        "size": 7318,
+        "blob_id": "0a23f6ce98e3d5c04af5c736666f2a1df0797940",
+        "sha256": null
+      },
+      {
+        "name": "vocab.json",
+        "size": 2776833,
+        "blob_id": "4783fe10ac3adce15ac8f358ef5462739852c569",
+        "sha256": null
+      }
+    ]
+  },
+  {
+    "repo": "EleutherAI/hendrycks_math",
+    "type": "dataset",
+    "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+    "destination": "datasets/MATH",
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size": 2307,
+        "blob_id": "28df5f900b358436f0267334b3e3e9af33f917ba",
+        "sha256": null
+      },
+      {
+        "name": "README.md",
+        "size": 3926,
+        "blob_id": "9ab6422553ffa7c65f5c11386d1599fc77149101",
+        "sha256": null
+      },
+      {
+        "name": "algebra/test-00000-of-00001.parquet",
+        "size": 353114,
+        "blob_id": "c8819ffc9da988a178db235aad930d546df8daf5",
+        "sha256": "0e04a850dac9cfc758eac0c80afd2d0cc65e29ea72f916c8ac1045b12af937f5"
+      },
+      {
+        "name": "algebra/train-00000-of-00001.parquet",
+        "size": 505186,
+        "blob_id": "4e10b7f00b5b2e143fefa720f36a0d8d92876f4b",
+        "sha256": "73347f5b55869f21ff094361025dbd12d291e971aa4d72142eacee10438e449f"
+      },
+      {
+        "name": "counting_and_probability/test-00000-of-00001.parquet",
+        "size": 175032,
+        "blob_id": "848cb85feb3196d4b8efc6c625a164b428afdd7b",
+        "sha256": "c324818949c75a6227c0328a8499d58023cbbf6757cfc1736f5ab24cc8d87966"
+      },
+      {
+        "name": "counting_and_probability/train-00000-of-00001.parquet",
+        "size": 329354,
+        "blob_id": "f8a3bb1f3fa5bb517ac0c0836ffa425755be32c0",
+        "sha256": "d37ae017930df41678edee50dcde18c17fb06afaff9eb505c1b95f1002bfcb31"
+      },
+      {
+        "name": "geometry/test-00000-of-00001.parquet",
+        "size": 263835,
+        "blob_id": "0c206ce59e0b2354da80902755208d11fcd9f01e",
+        "sha256": "98720f3a8134ad9784fd8951195245264495df03ffc5c9485a9a54ff5ae2431a"
+      },
+      {
+        "name": "geometry/train-00000-of-00001.parquet",
+        "size": 549388,
+        "blob_id": "f65ddf2e85d7b84e4ecec4f94415fa75811961cf",
+        "sha256": "9dbf5e5b55499e696e0ba72da9d85d4f0be3acbf7eaa6cb014b0fc78bb63784f"
+      },
+      {
+        "name": "intermediate_algebra/test-00000-of-00001.parquet",
+        "size": 394797,
+        "blob_id": "f4747155c4aea17371a412297273df2a2d3d2a7c",
+        "sha256": "e859f72486c951c2017da880541ca729940eaa986b0364eb23e238983df9bfeb"
+      },
+      {
+        "name": "intermediate_algebra/train-00000-of-00001.parquet",
+        "size": 575154,
+        "blob_id": "ef7dc38ba2f4c56ef3b0346ba9ab29dc25b86fd4",
+        "sha256": "0c87f3798ebdfb915b1f9b6fc13c1a8d064c3cb91631ccbe85b83ed5d71150f6"
+      },
+      {
+        "name": "number_theory/test-00000-of-00001.parquet",
+        "size": 182003,
+        "blob_id": "adb29d6efb5d2100cd77766e451c1022d996582a",
+        "sha256": "ba156c9c9fa2040836ba12135fd964e6e67d6bccd8c469ec4a3ad941f8f6fbe9"
+      },
+      {
+        "name": "number_theory/train-00000-of-00001.parquet",
+        "size": 308653,
+        "blob_id": "22df4a6c8ce4e4a7723a356aa4a49f9ad5b48f34",
+        "sha256": "81c08649149b39811f2d1d7ddf5dfccf6c4c8044a2e169cfb24db09160c941f4"
+      },
+      {
+        "name": "prealgebra/test-00000-of-00001.parquet",
+        "size": 267729,
+        "blob_id": "5c29431d1feb1730fd5a59cf4b4fd909938dada9",
+        "sha256": "301e5d8ade5c7b5038032532e498bdc9dca799e7f1061a63f2e7d980803240cc"
+      },
+      {
+        "name": "prealgebra/train-00000-of-00001.parquet",
+        "size": 383626,
+        "blob_id": "ab75ff065359200210dd2e1150b84e965f8baee2",
+        "sha256": "765b526fb5c0b8385cb7be2c16bf4f6f28cf71f2bc15c826abfbb5fa7f8616cc"
+      },
+      {
+        "name": "precalculus/test-00000-of-00001.parquet",
+        "size": 242241,
+        "blob_id": "3734d1be19890f29a41028d83704bf0916975dbc",
+        "sha256": "da37474ba3761ae5727af3844a7ba963a735bd6a14c65e6137593669a4fe3b9c"
+      },
+      {
+        "name": "precalculus/train-00000-of-00001.parquet",
+        "size": 353745,
+        "blob_id": "30462b3189c16d657f041a2239884c99ccb0f028",
+        "sha256": "28bb1ff95525c8d32521509bef91de76339659f5467a381e6e8deea204538f0e"
+      }
+    ]
+  },
+  {
+    "repo": "openai/gsm8k",
+    "type": "dataset",
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "destination": "datasets/GSM8K",
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size": 1610,
+        "blob_id": "227449ad6054efe1ce07c6aa12090bc57103f85f",
+        "sha256": null
+      },
+      {
+        "name": "README.md",
+        "size": 7935,
+        "blob_id": "ad25b2c451d0fcd2793678b2baa917c962acf281",
+        "sha256": null
+      },
+      {
+        "name": "main/test-00000-of-00001.parquet",
+        "size": 419088,
+        "blob_id": "861005fb045993f46d198aa797440f4096f9aa17",
+        "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59"
+      },
+      {
+        "name": "main/train-00000-of-00001.parquet",
+        "size": 2306545,
+        "blob_id": "61b47c916c27533feaa3763484ae0ea58f92b056",
+        "sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d"
+      }
+    ]
+  }
+]

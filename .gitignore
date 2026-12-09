@@ -1,0 +1,14 @@
+# Local model/data weights and generated experiments.
+/models/
+/datasets/
+/checkpoints/
+/results/
+/logs/
+/.cache/
+/.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.wandb/
+/wandb/
+.env

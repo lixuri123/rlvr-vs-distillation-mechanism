@@ -1,0 +1,16 @@
+{
+  "purpose": "256-draw baseline; small fixed cohort, independently repeat zero-hit cases",
+  "model_path": "models/Qwen2.5-Math-1.5B",
+  "dataset_split": "test",
+  "questions": 20,
+  "selection_seed": 42,
+  "sampling_seed": 20261210,
+  "samples_per_question": 256,
+  "generation_batch_size": 16,
+  "max_new_tokens": 2048,
+  "temperature": 0.9,
+  "top_p": 1.0,
+  "top_k": 50,
+  "prompt_template": "Problem: {problem}\nSolution: Solve the problem and put the final answer in \\boxed{{}}.\n",
+  "output_dir": "results/passk_formal_20x256_seed42"
+}
