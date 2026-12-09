@@ -1,0 +1,4 @@
+﻿question_id,level,pilot_512_correct,repeat_512_correct,repeat_2048_correct,pilot_512_cutoffs,repeat_512_cutoffs,repeat_2048_cutoffs,matching_prefixes,paired_samples
+algebra/test/270,Level 4,0,0,6,7,8,1,8,8
+geometry/test/438,Level 5,0,0,0,8,8,0,8,8
+intermediate_algebra/test/185,Level 5,0,0,3,8,8,0,8,8

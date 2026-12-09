@@ -1,0 +1,26 @@
+[
+  {
+    "question_id": "intermediate_algebra/test/185",
+    "subject": "intermediate_algebra",
+    "level": "Level 5",
+    "problem": "Let $z$ be a complex number such that\n\\[z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2}.\\]Find\n\\[z^{85} + \\frac{1}{z^{85}}.\\]",
+    "solution": "From $z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2},$\n\\[z + \\frac{1}{z} - \\frac{1}{2} = \\frac{\\sqrt{5}}{2}.\\]Squaring both sides, we end up with\n\\[z^2 - z + \\frac{9}{4} - \\frac{1}{z} + \\frac{1}{z^2} = \\frac{5}{4}.\\]Then\n\\[z^2 - z + 1 - \\frac{1}{z} + \\frac{1}{z^2} = 0.\\]Hence, $z^4 - z^3 + z^2 - z + 1 = 0.$  Then\n\\[(z + 1)(z^4 - z^3 + z^2 - z + 1) = 0,\\]which expands as $z^5 + 1 = 0.$  This gives us $z^5 = -1.$\n\nTherefore,\n\\[z^{85} + \\frac{1}{z^{85}} = (z^5)^{17} + \\frac{1}{(z^5)^{17}} = (-1)^{17} + \\frac{1}{(-1)^{17}} = \\boxed{-2}.\\]",
+    "problem_sha256": "e69c96862ea91bd8a379f67a4df22c9e4fea1e7ecbc86c69904ecdc851068fb3"
+  },
+  {
+    "question_id": "algebra/test/270",
+    "subject": "algebra",
+    "level": "Level 4",
+    "problem": "The average of Amy's, Ben's, and Chris's ages is 6. Four years ago,  Chris was the same age as Amy is now. In four years, Ben's age will be $\\frac{3}{5}$ of Amy's age at that time. How many years old is Chris now?",
+    "solution": "Let Amy's, Ben's, and Chris's ages be $a$, $b$, and $c$, respectively. We have the equations \\begin{align*} \\tag{1}\n\\frac{a+b+c}{3}=6 \\Rightarrow a+b+c&=18 \\\\ \\tag{2}\nc-4&=a\\\\ \\tag{3}\nb+4&=\\frac{3}{5}(a+4)\n\\end{align*} From Equation (3), we have $b=\\frac{3}{5}(a+4)-4$. We substitute Equation (2) into Equation (3) to eliminate $a$, to get $b=\\frac{3}{5}(c)-4$. Substituting this last equation and Equation (2) into Equation (1) to eliminate $a$ and $b$, we have  \\[[c-4]+[\\frac{3}{5}(c)-4]+c=18\\] Solving for $c$, we find that $c=10$. Thus, Chris's age is $\\boxed{10}$.",
+    "problem_sha256": "b787f6e038899054d1924112f217430ac6ecf5c8d0104b4c98bfb105d0a84a8c"
+  },
+  {
+    "question_id": "geometry/test/438",
+    "subject": "geometry",
+    "level": "Level 5",
+    "problem": "Two parallel chords in a circle have lengths 10 and 14, and the distance between them is 6. The chord parallel to these chords and midway between them is of length $\\sqrt{a}$. Find the value of $a$. [asy]\nimport olympiad; import geometry; size(100); defaultpen(linewidth(0.8));\ndraw(unitcircle);\ndraw(Label(\"14\",align=N),dir(30)--dir(150));\ndraw(Label(\"10\",align=N),dir(-40)--dir(-140));\ndraw(Label(\"$\\sqrt{a}$\",align=N),dir(-5)--dir(-175));\ndistance(rotate(90)*\"6\",(1,Sin(30)),(1,Sin(-40)),-9,Arrows(size=1));\n\n[/asy]",
+    "solution": "Let $x$ be the distance from the center $O$ of the circle to the chord of length $10$, and let $y$ be the distance from $O$ to the chord of length $14$. Let $r$ be the radius.  Then, \\begin{align*}\nx^2+25&=r^2,\\\\\ny^2+49&=r^2,\\\\\n{\\rm so}\\qquad x^2+25&=y^2+49.\\\\\n{\\rm Therefore,}\\qquad x^2-y^2&=(x-y)(x+y)=24.\n\\end{align*}[asy]\nimport olympiad; import geometry; size(100); defaultpen(linewidth(0.8));\ndraw(unitcircle);\npair midpoint14 = (dir(40)+dir(140))/2;\npair midpoint10 = (dir(-30)+dir(-150))/2;\ndraw(Label(\"7\",align=N),dir(40)--midpoint14);\ndraw(Label(\"7\",align=N),midpoint14--dir(140));\ndraw(Label(\"5\",align=S),dir(-30)--midpoint10);\ndraw(Label(\"5\",align=S),midpoint10--dir(-150));\ndraw(Label(\"$y$\",align=E),origin--midpoint14);\ndraw(Label(\"$x$\",align=E),origin--midpoint10);\ndraw(Label(\"$r$\",align=E),dir(40)--origin);\ndraw(Label(\"$r$\",align=E),dir(-30)--origin);\nlabel(\"$O$\",origin,W);\n[/asy]\n\nIf the chords are on the same side of the center of the circle, $x-y=6$. If they are on opposite sides, $x+y=6$. But $x-y=6$ implies that $x+y=4$, which is impossible. Hence $x+y=6$ and $x-y=4$. Solve these equations simultaneously to get $x=5$ and $y=1$. Thus, $r^2=50$, and the chord parallel to the given chords and midway between them is two units from the center. If the chord is of length $2d$, then $d^2+4=50$, $d^2=46$, and $a=(2d)^2=\\boxed{184}$.",
+    "problem_sha256": "ca4cab33fde3455c0238ab887cf97aeda24ea0a20ff30b33721bf68228c7de8a"
+  }
+]

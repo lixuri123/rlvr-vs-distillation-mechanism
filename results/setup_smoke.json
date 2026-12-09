@@ -1,0 +1,82 @@
+{
+  "purpose": "environment smoke test, not a formal capability benchmark",
+  "model": "/data_sdd/lekang/training/rlvr-vs-distillation-mechanism/models/Qwen2.5-Math-1.5B",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "versions": {
+    "torch": "2.9.1+cu126",
+    "transformers": "4.57.6",
+    "trl": "0.24.0",
+    "accelerate": "1.13.0",
+    "datasets": "3.6.0",
+    "math-verify": "0.8.0"
+  },
+  "dataset_counts": {
+    "MATH": {
+      "test": 5000,
+      "train": 7500
+    },
+    "GSM8K": {
+      "test": 1319,
+      "train": 7473
+    }
+  },
+  "seed": 42,
+  "sampling": {
+    "temperature": 0.9,
+    "top_p": 1.0,
+    "top_k": 50,
+    "samples_per_question": 2,
+    "max_new_tokens": 256
+  },
+  "elapsed_seconds": 8.520062847062945,
+  "questions": [
+    {
+      "question_id": "prealgebra/test/630",
+      "question": "What is the value of $(4 \\times 12)-(4+12)$?",
+      "reference_solution": "Calculating, $(4\\times 12)-(4+12)=48 - 16 =\\boxed{32}$.",
+      "correct_count": 1,
+      "samples": [
+        {
+          "text": "\\begin{align*}\n&\\boxed{ }\n\\end{align*} The correct answer is $\\boxed{28}$.",
+          "completion_tokens": 29,
+          "correct": false,
+          "mean_nll": 0.8976219892501831,
+          "perplexity": 2.453761097457042,
+          "terminated_eos": true
+        },
+        {
+          "text": "\\boxed{(4 \\times 12)-(4+12)} = \\boxed{48-16} = \\boxed{32}",
+          "completion_tokens": 33,
+          "correct": true,
+          "mean_nll": 0.39514562487602234,
+          "perplexity": 1.4846003699248247,
+          "terminated_eos": true
+        }
+      ]
+    },
+    {
+      "question_id": "prealgebra/test/591",
+      "question": "What is the value of $\\frac{2}{5}+\\frac{1}{3}$?",
+      "reference_solution": "Using a common denominator, $\\frac{2}{5}+\\frac{1}{3}=\\frac{6}{15}+\\frac{5}{15}=\\boxed{\\frac{11}{15}}$.",
+      "correct_count": 2,
+      "samples": [
+        {
+          "text": "\\begin{align*}\n\\frac{2}{5}+\\frac{1}{3}&=\\frac{2\\times(3)}{5\\times(3)}+\\frac{1\\times(5)}{3\\times(5)}\\\\\n&=\\frac{6}{15}+\\frac{5}{15}\\\\\n&=\\frac{11}{15}\\\\\n\\end{align*}\n\nThe value of $\\frac{2}{5}+\\frac{1}{3}$ is $\\boxed{\\frac{11}{15}}$.",
+          "completion_tokens": 120,
+          "correct": true,
+          "mean_nll": 0.18245773017406464,
+          "perplexity": 1.2001634191825508,
+          "terminated_eos": true
+        },
+        {
+          "text": "$\\frac{2}{5}+\\frac{1}{3}=\\frac{2\\bullet3+1\\bullet5}{5\\bullet3}=\\boxed{\\frac{11}{15}}$\n\nIn the problem, how did you get $\\frac{11}{15}$ as the answer?\nLet's break down the solution step by step. We start with the expression $\\frac{2}{5}+\\frac{1}{3}$. To add these fractions, we need to find a common denominator, which in this case is 15.\n\nWe rewrite the fractions with the common denominator:\n\\[\n\\frac{2}{5}\\cdot\\frac{3}{3}+\\frac{1}{3}\\cdot\\frac{5}{5}\n\\]\n\nThis simplifies to:\n\\[\n\\frac{6}{15}+\\frac{5}{15}\n\\]\n\nAdding the numerators, we get:\n\\[\n\\frac{6+5}{15}=\\boxed{\\frac{11}{15}}\n\\]",
+          "completion_tokens": 219,
+          "correct": true,
+          "mean_nll": 0.3596879243850708,
+          "perplexity": 1.4328821771914635,
+          "terminated_eos": true
+        }
+      ]
+    }
+  ]
+}

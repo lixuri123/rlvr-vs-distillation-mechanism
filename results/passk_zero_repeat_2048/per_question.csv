@@ -1,0 +1,4 @@
+﻿question_id,subject,level,reference_status,correct_count,unresolved_count,samples,bin,length_cutoffs
+intermediate_algebra/test/185,intermediate_algebra,Level 5,ok,3,0,8,[1-4],0
+algebra/test/270,algebra,Level 4,ok,6,0,8,[5-8],1
+geometry/test/438,geometry,Level 5,ok,0,0,8,[0],0

@@ -1,0 +1,23 @@
+Running 20 of 20 questions, 8 samples each, max 512 tokens
+[1/20] intermediate_algebra/test/806 Level 4: 1/8, unresolved=0, cutoff=7, 20.9s
+[2/20] geometry/test/101 Level 1: 7/8, unresolved=0, cutoff=0, 12.0s
+[3/20] counting_and_probability/test/346 Level 5: 2/8, unresolved=0, cutoff=8, 14.5s
+[4/20] counting_and_probability/test/113 Level 1: 7/8, unresolved=0, cutoff=1, 14.6s
+[5/20] counting_and_probability/test/179 Level 1: 8/8, unresolved=0, cutoff=0, 14.1s
+[6/20] intermediate_algebra/test/750 Level 2: 2/8, unresolved=0, cutoff=6, 14.6s
+[7/20] intermediate_algebra/test/185 Level 5: 0/8, unresolved=0, cutoff=8, 14.6s
+[8/20] prealgebra/test/706 Level 2: 5/8, unresolved=0, cutoff=2, 14.6s
+[9/20] algebra/test/270 Level 4: 0/8, unresolved=0, cutoff=7, 14.6s
+[10/20] counting_and_probability/test/221 Level 1: 4/8, unresolved=0, cutoff=2, 14.6s
+[11/20] algebra/test/1027 Level 4: 3/8, unresolved=0, cutoff=1, 14.6s
+[12/20] algebra/test/781 Level 3: 4/8, unresolved=0, cutoff=2, 14.7s
+[13/20] geometry/test/438 Level 5: 0/8, unresolved=0, cutoff=8, 14.6s
+[14/20] intermediate_algebra/test/380 Level 4: 2/8, unresolved=0, cutoff=7, 15.0s
+[15/20] geometry/test/133 Level 3: 8/8, unresolved=0, cutoff=1, 14.5s
+[16/20] prealgebra/test/244 Level 2: 7/8, unresolved=0, cutoff=1, 14.5s
+[17/20] counting_and_probability/test/305 Level 2: 7/8, unresolved=0, cutoff=0, 14.3s
+[18/20] prealgebra/test/814 Level 3: 3/8, unresolved=0, cutoff=2, 14.6s
+[19/20] algebra/test/574 Level 3: 4/8, unresolved=0, cutoff=1, 15.1s
+[20/20] algebra/test/1035 Level 5: 1/8, unresolved=0, cutoff=7, 14.6s
+Complete: /data_sdd/lekang/training/rlvr-vs-distillation-mechanism/results/passk_pilot_20x8_seed42
+{"purpose": "20-question pipeline pilot; not a capability-boundary measurement", "sample_count_per_question": 8, "selected_questions": 20, "completed_questions": 20, "fully_graded_questions": 20, "ungradable_reference_questions": 0, "questions_with_unresolved_samples": 0, "generated_samples": 160, "correct_samples": 75, "grade_status_counts": {"graded": 94, "format_failure": 66}, "length_cutoffs": 71, "completion_tokens": 63608, "question_levels": {"Level 4": 4, "Level 1": 4, "Level 5": 4, "Level 2": 4, "Level 3": 4}, "question_subjects": {"intermediate_algebra": 4, "geometry": 3, "counting_and_probability": 5, "prealgebra": 3, "algebra": 5}, "bins": {"[0]": 3, "[1-4]": 10, "[5-8]": 7}, "pass_at_k": [{"k": 1, "pass_at_k": 0.46875, "questions_fully_graded": 20, "unresolved_as_wrong": 0.46875, "unresolved_as_correct": 0.46875}, {"k": 2, "pass_at_k": 0.6214285714285714, "questions_fully_graded": 20, "unresolved_as_wrong": 0.6214285714285714, "unresolved_as_correct": 0.6214285714285714}, {"k": 4, "pass_at_k": 0.7585714285714286, "questions_fully_graded": 20, "unresolved_as_wrong": 0.7585714285714286, "unresolved_as_correct": 0.7585714285714286}, {"k": 8, "pass_at_k": 0.85, "questions_fully_graded": 20, "unresolved_as_wrong": 0.85, "unresolved_as_correct": 0.85}], "zero_hit_questions": 3, "zero_hit_95pct_upper_p": 0.31234397806636793, "zero_hit_interpretation": "Observed 0 correct in 8 draws; not proof of inability.", "session_elapsed_seconds": 316.7925510518253}

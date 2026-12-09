@@ -1,10 +1,7 @@
-# Local model/data weights and generated experiments.
+# Local model weights, checkpoints and temporary caches.
 /models/
-/datasets/
 /checkpoints/
-/results/
-/logs/
-/.cache/
+.cache/
 /.venv/
 __pycache__/
 *.py[cod]

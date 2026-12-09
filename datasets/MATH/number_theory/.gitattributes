@@ -1,0 +1,2 @@
+# Keep small dataset shards as regular Git blobs in this research repository.
+*.parquet -filter -diff -merge -text

@@ -1,0 +1,32 @@
+{
+  "config": {
+    "purpose": "20-question pipeline pilot; not a capability-boundary measurement",
+    "model_path": "models/Qwen2.5-Math-1.5B",
+    "dataset_split": "test",
+    "questions": 20,
+    "selection_seed": 42,
+    "sampling_seed": 20261209,
+    "samples_per_question": 8,
+    "generation_batch_size": 8,
+    "max_new_tokens": 512,
+    "temperature": 0.9,
+    "top_p": 1.0,
+    "top_k": 50,
+    "prompt_template": "Problem: {problem}\nSolution: Solve the problem and put the final answer in \\boxed{{}}.\n",
+    "output_dir": "results/passk_pilot_20x8_seed42",
+    "cohort_source": "level-stratified MATH test"
+  },
+  "cohort_sha256": "70f39376834db88310419044afb62c60a096dd5d78ae4f74b68dbcc1e8e70a65",
+  "model_revision": "4a83ca6e4526a4f2da3aa259ec36c259f66b2ab2",
+  "dataset_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+  "grader_version": "last-complete-box-no-fallback-v1",
+  "model_dtype": "bfloat16",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "versions": {
+    "torch": "2.9.1+cu126",
+    "transformers": "4.57.6",
+    "math-verify": "0.8.0",
+    "pyarrow": "26.0.1"
+  },
+  "library_generation": "transformers generate, sampling only; no model update"
+}

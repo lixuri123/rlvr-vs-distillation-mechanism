@@ -1,0 +1,70 @@
+{
+  "purpose": "20-question pipeline pilot; not a capability-boundary measurement",
+  "sample_count_per_question": 8,
+  "selected_questions": 20,
+  "completed_questions": 20,
+  "fully_graded_questions": 20,
+  "ungradable_reference_questions": 0,
+  "questions_with_unresolved_samples": 0,
+  "generated_samples": 160,
+  "correct_samples": 75,
+  "grade_status_counts": {
+    "graded": 94,
+    "format_failure": 66
+  },
+  "length_cutoffs": 71,
+  "completion_tokens": 63608,
+  "question_levels": {
+    "Level 4": 4,
+    "Level 1": 4,
+    "Level 5": 4,
+    "Level 2": 4,
+    "Level 3": 4
+  },
+  "question_subjects": {
+    "intermediate_algebra": 4,
+    "geometry": 3,
+    "counting_and_probability": 5,
+    "prealgebra": 3,
+    "algebra": 5
+  },
+  "bins": {
+    "[0]": 3,
+    "[1-4]": 10,
+    "[5-8]": 7
+  },
+  "pass_at_k": [
+    {
+      "k": 1,
+      "pass_at_k": 0.46875,
+      "questions_fully_graded": 20,
+      "unresolved_as_wrong": 0.46875,
+      "unresolved_as_correct": 0.46875
+    },
+    {
+      "k": 2,
+      "pass_at_k": 0.6214285714285714,
+      "questions_fully_graded": 20,
+      "unresolved_as_wrong": 0.6214285714285714,
+      "unresolved_as_correct": 0.6214285714285714
+    },
+    {
+      "k": 4,
+      "pass_at_k": 0.7585714285714286,
+      "questions_fully_graded": 20,
+      "unresolved_as_wrong": 0.7585714285714286,
+      "unresolved_as_correct": 0.7585714285714286
+    },
+    {
+      "k": 8,
+      "pass_at_k": 0.85,
+      "questions_fully_graded": 20,
+      "unresolved_as_wrong": 0.85,
+      "unresolved_as_correct": 0.85
+    }
+  ],
+  "zero_hit_questions": 3,
+  "zero_hit_95pct_upper_p": 0.31234397806636793,
+  "zero_hit_interpretation": "Observed 0 correct in 8 draws; not proof of inability.",
+  "session_elapsed_seconds": 316.7925510518253
+}

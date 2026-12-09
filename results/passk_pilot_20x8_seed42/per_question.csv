@@ -1,0 +1,21 @@
+﻿question_id,subject,level,reference_status,correct_count,unresolved_count,samples,bin,length_cutoffs
+intermediate_algebra/test/806,intermediate_algebra,Level 4,ok,1,0,8,[1-4],7
+geometry/test/101,geometry,Level 1,ok,7,0,8,[5-8],0
+counting_and_probability/test/346,counting_and_probability,Level 5,ok,2,0,8,[1-4],8
+counting_and_probability/test/113,counting_and_probability,Level 1,ok,7,0,8,[5-8],1
+counting_and_probability/test/179,counting_and_probability,Level 1,ok,8,0,8,[5-8],0
+intermediate_algebra/test/750,intermediate_algebra,Level 2,ok,2,0,8,[1-4],6
+intermediate_algebra/test/185,intermediate_algebra,Level 5,ok,0,0,8,[0],8
+prealgebra/test/706,prealgebra,Level 2,ok,5,0,8,[5-8],2
+algebra/test/270,algebra,Level 4,ok,0,0,8,[0],7
+counting_and_probability/test/221,counting_and_probability,Level 1,ok,4,0,8,[1-4],2
+algebra/test/1027,algebra,Level 4,ok,3,0,8,[1-4],1
+algebra/test/781,algebra,Level 3,ok,4,0,8,[1-4],2
+geometry/test/438,geometry,Level 5,ok,0,0,8,[0],8
+intermediate_algebra/test/380,intermediate_algebra,Level 4,ok,2,0,8,[1-4],7
+geometry/test/133,geometry,Level 3,ok,8,0,8,[5-8],1
+prealgebra/test/244,prealgebra,Level 2,ok,7,0,8,[5-8],1
+counting_and_probability/test/305,counting_and_probability,Level 2,ok,7,0,8,[5-8],0
+prealgebra/test/814,prealgebra,Level 3,ok,3,0,8,[1-4],2
+algebra/test/574,algebra,Level 3,ok,4,0,8,[1-4],1
+algebra/test/1035,algebra,Level 5,ok,1,0,8,[1-4],7

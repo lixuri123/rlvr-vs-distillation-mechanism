@@ -1,0 +1,43 @@
+{
+  "scope": "pilot; not a formal 256-draw zero bin",
+  "paired_prefix_matches": 24,
+  "paired_samples": 24,
+  "rows": [
+    {
+      "question_id": "algebra/test/270",
+      "level": "Level 4",
+      "pilot_512_correct": 0,
+      "repeat_512_correct": 0,
+      "repeat_2048_correct": 6,
+      "pilot_512_cutoffs": 7,
+      "repeat_512_cutoffs": 8,
+      "repeat_2048_cutoffs": 1,
+      "matching_prefixes": 8,
+      "paired_samples": 8
+    },
+    {
+      "question_id": "geometry/test/438",
+      "level": "Level 5",
+      "pilot_512_correct": 0,
+      "repeat_512_correct": 0,
+      "repeat_2048_correct": 0,
+      "pilot_512_cutoffs": 8,
+      "repeat_512_cutoffs": 8,
+      "repeat_2048_cutoffs": 0,
+      "matching_prefixes": 8,
+      "paired_samples": 8
+    },
+    {
+      "question_id": "intermediate_algebra/test/185",
+      "level": "Level 5",
+      "pilot_512_correct": 0,
+      "repeat_512_correct": 0,
+      "repeat_2048_correct": 3,
+      "pilot_512_cutoffs": 8,
+      "repeat_512_cutoffs": 8,
+      "repeat_2048_cutoffs": 0,
+      "matching_prefixes": 8,
+      "paired_samples": 8
+    }
+  ]
+}

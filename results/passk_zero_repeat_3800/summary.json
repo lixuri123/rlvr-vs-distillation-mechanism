@@ -1,0 +1,64 @@
+{
+  "purpose": "Paired 8-draw output-budget extension from 2048 to 3800, within native 4096-token context; not formal Pass@256",
+  "sample_count_per_question": 8,
+  "selected_questions": 3,
+  "completed_questions": 3,
+  "fully_graded_questions": 3,
+  "ungradable_reference_questions": 0,
+  "questions_with_unresolved_samples": 0,
+  "generated_samples": 24,
+  "correct_samples": 9,
+  "grade_status_counts": {
+    "graded": 24
+  },
+  "length_cutoffs": 0,
+  "completion_tokens": 28416,
+  "question_levels": {
+    "Level 5": 2,
+    "Level 4": 1
+  },
+  "question_subjects": {
+    "intermediate_algebra": 1,
+    "algebra": 1,
+    "geometry": 1
+  },
+  "bins": {
+    "[0]": 1,
+    "[1-4]": 1,
+    "[5-8]": 1
+  },
+  "pass_at_k": [
+    {
+      "k": 1,
+      "pass_at_k": 0.375,
+      "questions_fully_graded": 3,
+      "unresolved_as_wrong": 0.375,
+      "unresolved_as_correct": 0.375
+    },
+    {
+      "k": 2,
+      "pass_at_k": 0.5357142857142857,
+      "questions_fully_graded": 3,
+      "unresolved_as_wrong": 0.5357142857142857,
+      "unresolved_as_correct": 0.5357142857142857
+    },
+    {
+      "k": 4,
+      "pass_at_k": 0.6428571428571429,
+      "questions_fully_graded": 3,
+      "unresolved_as_wrong": 0.6428571428571429,
+      "unresolved_as_correct": 0.6428571428571429
+    },
+    {
+      "k": 8,
+      "pass_at_k": 0.6666666666666666,
+      "questions_fully_graded": 3,
+      "unresolved_as_wrong": 0.6666666666666666,
+      "unresolved_as_correct": 0.6666666666666666
+    }
+  ],
+  "zero_hit_questions": 1,
+  "zero_hit_95pct_upper_p": 0.31234397806636793,
+  "zero_hit_interpretation": "Observed 0 correct in 8 draws; not proof of inability.",
+  "session_elapsed_seconds": 167.4113767761737
+}

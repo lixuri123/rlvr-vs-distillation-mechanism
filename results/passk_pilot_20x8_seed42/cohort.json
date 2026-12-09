@@ -1,0 +1,162 @@
+[
+  {
+    "question_id": "intermediate_algebra/test/806",
+    "subject": "intermediate_algebra",
+    "level": "Level 4",
+    "problem": "If\n\\[\\sqrt[3]{2} = a + \\cfrac{1}{b + \\cfrac{1}{c + \\cfrac{1}{d + \\dotsb}}},\\]where $a,$ $b,$ $c,$ $d$ are positive integers, compute $b.$",
+    "solution": "We know that\n\\[\\sqrt[3]{2} = a + \\cfrac{1}{b + \\cfrac{1}{c + \\cfrac{1}{d + \\dotsb}}} > a,\\]and\n\\[\\sqrt[3]{2} = a + \\cfrac{1}{b + \\cfrac{1}{c + \\cfrac{1}{d + \\dotsb}}} < a + 1.\\]The integer $a$ that satisfies $a < \\sqrt[3]{2} < a + 1$ is $a = 1.$\n\nThen\n\\[\\sqrt[3]{2} - 1 = \\cfrac{1}{b + \\cfrac{1}{c + \\cfrac{1}{d + \\dotsb}}},\\]so\n\\[\\frac{1}{\\sqrt[3]{2} - 1} = b + \\cfrac{1}{c + \\cfrac{1}{d + \\dotsb}}.\\]As before, $b$ must satisfy\n\\[b < \\frac{1}{\\sqrt[3]{2} - 1} < b + 1.\\]Rationalizing the denominator, we get\n\\[\\frac{1}{\\sqrt[3]{2} - 1} = \\frac{\\sqrt[3]{4} + \\sqrt[3]{2} + 1}{(\\sqrt[3]{2} - 1)(\\sqrt[3]{4} + \\sqrt[3]{2} + 1)} = \\frac{\\sqrt[3]{4} + \\sqrt[3]{2} + 1}{2 - 1} = \\sqrt[3]{4} + \\sqrt[3]{2} + 1.\\]We have that\n\\[\\sqrt[3]{4} + \\sqrt[3]{2} + 1 > 1 + 1 + 1 = 3.\\]Also, $1.3^3 = 2.197 > 2$ and $1.6^3 = 4.096 > 4,$ so\n\\[\\sqrt[3]{4} + \\sqrt[3]{2} + 1 < 1.3 + 1.6 + 1 = 3.9 < 4,\\]so $b = \\boxed{3}.$",
+    "problem_sha256": "d134ecb6ff4b394f63d6faa4c32b947709dc02a13ef22330c507583c3b75986b"
+  },
+  {
+    "question_id": "geometry/test/101",
+    "subject": "geometry",
+    "level": "Level 1",
+    "problem": "If the area of the triangle shown is 40, what is $r$? [asy]\nimport graph; size(200); defaultpen(linewidth(0.8));\n\nreal xmin=0;\nreal xmax=12;\nreal ymin=0;\nreal ymax=10;\n\nxlimits(xmin, xmax);\n\nylimits(ymin, ymax);\n\nxaxis(\"$x$\",0,12,EndArrow);\nyaxis(\"$y$\",0,10,EndArrow);\ndot(Label(\"$O$\",align=SW),(0,0));\ndraw((0,8)--(10,0));\ndot(Label(\"$(0,8)$\",align=E),(0,8));\ndot(Label(\"$(r,0)$\",align=S),(10,0));\n[/asy]",
+    "solution": "The triangle is a right triangle, since the $x$- and $y$-axes are perpendicular to each other. So the base of the triangle is $r$ units long and the height of the triangle is $8$ units. The area of the triangle is $\\frac12(r)(8)=4r$. We're told that the area is $40$, so $4r=40\\qquad$, which means  $r=\\boxed{10}$.",
+    "problem_sha256": "42189f4dc9fdcc0b600b11658df168fde7c1fd2e104550b382b9295b63bf7de9"
+  },
+  {
+    "question_id": "counting_and_probability/test/346",
+    "subject": "counting_and_probability",
+    "level": "Level 5",
+    "problem": "The letters of the word `SIXTEEN' are randomly arranged.  What is the probability that the two E's are not next to each other?",
+    "solution": "The best way to do this is to find the probability that the two E's are next to each other.  There are $\\dfrac{7!}{2}$ arrangements of the word SIXTEEN.  If we want to find the number of arrangements such that the E's are next to each other, we find the number of arrangements of the six-letter word SIXT(EE)N (where we treat the two E's as a block), which is $6!$.  So the probability that an arrangement of the word SIXTEEN has the two E's next to each other is $\\dfrac{6!}{\\frac{7!}{2}} = \\dfrac{2}{7}$.  So the probability that the two E's aren't next to each other is $1 - \\dfrac{2}{7} = \\boxed{\\dfrac{5}{7}}$.",
+    "problem_sha256": "7635b50f79926f2a977f986b6b2c77b355dae0ba6835e758aec5be3a1bd26ea6"
+  },
+  {
+    "question_id": "counting_and_probability/test/113",
+    "subject": "counting_and_probability",
+    "level": "Level 1",
+    "problem": "What is the value of $(x + 1 - x)! \\div (x-x + 1)!$ in simplest form?",
+    "solution": "Combining like terms, we want to find the value of $(1)!\\div(1)!$, which is just $\\boxed{1}$.",
+    "problem_sha256": "b12faab846a907d48fc1f78f435acf3cb52b3a8a6bbde35a0aa5ae93590ae4cc"
+  },
+  {
+    "question_id": "counting_and_probability/test/179",
+    "subject": "counting_and_probability",
+    "level": "Level 1",
+    "problem": "In an orchestra, $60\\%$ of the musicians play string instruments, and the remainder play woodwind, brass, or percussion instruments. If the orchestra has 130 members, how many musicians do not play string instruments?",
+    "solution": "We know a person can either play a string instrument or not play a string instrument. $60\\% \\times 130 = 78$ musicians play string instruments, yielding $130-78 = \\boxed{52}$ musicians who do not play string instruments.",
+    "problem_sha256": "264d3f7cd79bb0e14563a010cb0baefa5a98d2ed654c8942f7ec282ca7f9f7a0"
+  },
+  {
+    "question_id": "intermediate_algebra/test/750",
+    "subject": "intermediate_algebra",
+    "level": "Level 2",
+    "problem": "Determine if the graph of the equation below is a parabola, circle, ellipse, hyperbola, point, line, two lines, or empty.\n\n$x^2 + 2y^2 - 6x - 20y + 59 = 12$",
+    "solution": "Completing the square in $x$ we can write this as \\[(x - 3)^2 - 9 + 2y^2 - 20y + 59 = 12.\\]Next, completing the square in $y$, this becomes \\[ (x-3)^2 - 9 + 2(y - 5)^2 - 50 + 59 = 12.\\]Combining all the constants, we have \\[ (x-3)^2 + 2(y-5)^2 = 12. \\]This is the equation of an $\\boxed{\\text{ellipse}}$.",
+    "problem_sha256": "cab2e99d297cb1f35d10e9c5f11ee2801c4dd7048c2a762a12f42e01e446cac4"
+  },
+  {
+    "question_id": "intermediate_algebra/test/185",
+    "subject": "intermediate_algebra",
+    "level": "Level 5",
+    "problem": "Let $z$ be a complex number such that\n\\[z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2}.\\]Find\n\\[z^{85} + \\frac{1}{z^{85}}.\\]",
+    "solution": "From $z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2},$\n\\[z + \\frac{1}{z} - \\frac{1}{2} = \\frac{\\sqrt{5}}{2}.\\]Squaring both sides, we end up with\n\\[z^2 - z + \\frac{9}{4} - \\frac{1}{z} + \\frac{1}{z^2} = \\frac{5}{4}.\\]Then\n\\[z^2 - z + 1 - \\frac{1}{z} + \\frac{1}{z^2} = 0.\\]Hence, $z^4 - z^3 + z^2 - z + 1 = 0.$  Then\n\\[(z + 1)(z^4 - z^3 + z^2 - z + 1) = 0,\\]which expands as $z^5 + 1 = 0.$  This gives us $z^5 = -1.$\n\nTherefore,\n\\[z^{85} + \\frac{1}{z^{85}} = (z^5)^{17} + \\frac{1}{(z^5)^{17}} = (-1)^{17} + \\frac{1}{(-1)^{17}} = \\boxed{-2}.\\]",
+    "problem_sha256": "e69c96862ea91bd8a379f67a4df22c9e4fea1e7ecbc86c69904ecdc851068fb3"
+  },
+  {
+    "question_id": "prealgebra/test/706",
+    "subject": "prealgebra",
+    "level": "Level 2",
+    "problem": "What is the smallest positive multiple of $13$ that is greater than $500?$",
+    "solution": "Dividing $500$ by $13$ gives a quotient $38$ with a remainder of $6$. In other words, \\[500 \\div 13=13 \\cdot 38+6.\\]So, the smallest positive multiple of $13$ that is greater than $500$ is \\[13\\cdot39=\\boxed{507}.\\]",
+    "problem_sha256": "84146e351d058f029cfcb4f972447dd5b79c2aece5bd9135dd6e3b26650b7c20"
+  },
+  {
+    "question_id": "algebra/test/270",
+    "subject": "algebra",
+    "level": "Level 4",
+    "problem": "The average of Amy's, Ben's, and Chris's ages is 6. Four years ago,  Chris was the same age as Amy is now. In four years, Ben's age will be $\\frac{3}{5}$ of Amy's age at that time. How many years old is Chris now?",
+    "solution": "Let Amy's, Ben's, and Chris's ages be $a$, $b$, and $c$, respectively. We have the equations \\begin{align*} \\tag{1}\n\\frac{a+b+c}{3}=6 \\Rightarrow a+b+c&=18 \\\\ \\tag{2}\nc-4&=a\\\\ \\tag{3}\nb+4&=\\frac{3}{5}(a+4)\n\\end{align*} From Equation (3), we have $b=\\frac{3}{5}(a+4)-4$. We substitute Equation (2) into Equation (3) to eliminate $a$, to get $b=\\frac{3}{5}(c)-4$. Substituting this last equation and Equation (2) into Equation (1) to eliminate $a$ and $b$, we have  \\[[c-4]+[\\frac{3}{5}(c)-4]+c=18\\] Solving for $c$, we find that $c=10$. Thus, Chris's age is $\\boxed{10}$.",
+    "problem_sha256": "b787f6e038899054d1924112f217430ac6ecf5c8d0104b4c98bfb105d0a84a8c"
+  },
+  {
+    "question_id": "counting_and_probability/test/221",
+    "subject": "counting_and_probability",
+    "level": "Level 1",
+    "problem": "How many integers between 200 and 300 are perfect squares?",
+    "solution": "Let $m$ be a positive integer. $200\\le m^2\\le300\\Rightarrow 15\\le m\\le17$. Therefore, exactly $\\boxed{3}$ integers ($15^2$, $16^2$, and $17^2$) are perfect squares between 200 and 300.",
+    "problem_sha256": "5867e568714daba5570becde2d9431de881a0a359309666e8bc993759d177f85"
+  },
+  {
+    "question_id": "algebra/test/1027",
+    "subject": "algebra",
+    "level": "Level 4",
+    "problem": "The equation $y = -6t^2 + 43t$ describes the height (in feet) of a projectile $t$ seconds after it is launched from the surface of Mars at 43 feet per second. In how many seconds will the projectile first reach 77 feet in height? Express your answer as a decimal rounded to the nearest tenth.",
+    "solution": "Setting $y$ to 77, we find the following: \\begin{align*}\n77& = -6t^2 + 43t\\\\\n0 & = -6t^2 + 43t - 77\\\\\n& = 6t^2 - 43t + 77\\\\\n& = (3t-11)(2t-7)\n\\end{align*}Our possible values for $t$ are $\\frac{11}{3} \\approx 3.667$ or $\\frac{7}{2} = 3.5.$ Of these, we choose the smaller $t$, or $\\boxed{3.5}.$",
+    "problem_sha256": "8deb03d135475245be5a026649278a4b61409f793c58cda37ab3b39f627ef63e"
+  },
+  {
+    "question_id": "algebra/test/781",
+    "subject": "algebra",
+    "level": "Level 3",
+    "problem": "At Central Middle School the $108$ students who take the AMC 8 meet in the evening to talk about problems and eat an average of two cookies apiece. Walter and Gretel are baking Bonnie's Best Bar Cookies this year. Their recipe, which makes a pan of $15$ cookies, list these items:\n\n$\\bullet$ $1\\frac{1}{2}$ cups of flour\n\n$\\bullet$ $2$ eggs\n\n$\\bullet$ $3$ tablespoons butter\n\n$\\bullet$ $\\frac{3}{4}$ cups sugar\n\n$\\bullet$ $1$ package of chocolate drops.\n\nThey will make only full recipes, no partial recipes.\n\nWalter and Gretel must make enough pans of cookies to supply $216$ cookies. There are $8$ tablespoons in a stick of butter. How many sticks of butter will be needed? (Some butter may be left over, of course.)",
+    "solution": "Since $216\\div 15=14.4,$ they will have to bake $15$ recipes. This requires $15\\times 3=45$ tablespoons of butter. So, $45\\div\n8=5.625,$ and $\\boxed{6}$ sticks are needed.",
+    "problem_sha256": "090f87df72497a252d0c4591b7487566f13e9306e125da6c8a59abcf744004fd"
+  },
+  {
+    "question_id": "geometry/test/438",
+    "subject": "geometry",
+    "level": "Level 5",
+    "problem": "Two parallel chords in a circle have lengths 10 and 14, and the distance between them is 6. The chord parallel to these chords and midway between them is of length $\\sqrt{a}$. Find the value of $a$. [asy]\nimport olympiad; import geometry; size(100); defaultpen(linewidth(0.8));\ndraw(unitcircle);\ndraw(Label(\"14\",align=N),dir(30)--dir(150));\ndraw(Label(\"10\",align=N),dir(-40)--dir(-140));\ndraw(Label(\"$\\sqrt{a}$\",align=N),dir(-5)--dir(-175));\ndistance(rotate(90)*\"6\",(1,Sin(30)),(1,Sin(-40)),-9,Arrows(size=1));\n\n[/asy]",
+    "solution": "Let $x$ be the distance from the center $O$ of the circle to the chord of length $10$, and let $y$ be the distance from $O$ to the chord of length $14$. Let $r$ be the radius.  Then, \\begin{align*}\nx^2+25&=r^2,\\\\\ny^2+49&=r^2,\\\\\n{\\rm so}\\qquad x^2+25&=y^2+49.\\\\\n{\\rm Therefore,}\\qquad x^2-y^2&=(x-y)(x+y)=24.\n\\end{align*}[asy]\nimport olympiad; import geometry; size(100); defaultpen(linewidth(0.8));\ndraw(unitcircle);\npair midpoint14 = (dir(40)+dir(140))/2;\npair midpoint10 = (dir(-30)+dir(-150))/2;\ndraw(Label(\"7\",align=N),dir(40)--midpoint14);\ndraw(Label(\"7\",align=N),midpoint14--dir(140));\ndraw(Label(\"5\",align=S),dir(-30)--midpoint10);\ndraw(Label(\"5\",align=S),midpoint10--dir(-150));\ndraw(Label(\"$y$\",align=E),origin--midpoint14);\ndraw(Label(\"$x$\",align=E),origin--midpoint10);\ndraw(Label(\"$r$\",align=E),dir(40)--origin);\ndraw(Label(\"$r$\",align=E),dir(-30)--origin);\nlabel(\"$O$\",origin,W);\n[/asy]\n\nIf the chords are on the same side of the center of the circle, $x-y=6$. If they are on opposite sides, $x+y=6$. But $x-y=6$ implies that $x+y=4$, which is impossible. Hence $x+y=6$ and $x-y=4$. Solve these equations simultaneously to get $x=5$ and $y=1$. Thus, $r^2=50$, and the chord parallel to the given chords and midway between them is two units from the center. If the chord is of length $2d$, then $d^2+4=50$, $d^2=46$, and $a=(2d)^2=\\boxed{184}$.",
+    "problem_sha256": "ca4cab33fde3455c0238ab887cf97aeda24ea0a20ff30b33721bf68228c7de8a"
+  },
+  {
+    "question_id": "intermediate_algebra/test/380",
+    "subject": "intermediate_algebra",
+    "level": "Level 4",
+    "problem": "Consider the two functions $f(x) = x^2 + 2bx + 1$ and $g(x) = 2a(x + b),$ where the variables $x$ and the constants $a$ and $b$ are real numbers.  Each such pair of constants $a$ and $b$ may be considered as a point $(a,b)$ in an $ab$-plane.  Let $S$ be the set of points $(a,b)$ for which the graphs of $y = f(x)$ and $y = g(x)$ do not intersect (in the $xy$-plane).  Find the area of $S.$",
+    "solution": "The graphs intersect when $f(x) = g(x)$ has a real root, or\n\\[x^2 + 2bx + 1 = 2a(x + b).\\]This simplifies to $x^2 + (2b - 2a) x + (1 - 2ab) = 0.$  Thus, we want this quadratic to have no real roots, which means its discriminant is negative:\n\\[(2b - 2a)^2 - 4(1 - 2ab) < 0.\\]This simplifies to $a^2 + b^2 < 1.$  This is the interior of the circle centered at $(0,0)$ with radius 1, so its area is $\\boxed{\\pi}.$",
+    "problem_sha256": "a861d710aa03b0cbe0e994c40a0c0b94eaf6427d2698bcfe1423bdbb2899c5e4"
+  },
+  {
+    "question_id": "geometry/test/133",
+    "subject": "geometry",
+    "level": "Level 3",
+    "problem": "What is the ratio of the measure of a regular hexagon's longest diagonal to the measure of its perimeter? Express your answer as a common fraction.",
+    "solution": "We draw a regular hexagon and one of its longest diagonals: [asy]\nsize(80);\ndraw((0,0)--(1,0)--(1.5,.5*sqrt(3))--(1,sqrt(3))--(0,sqrt(3))--(-.5,.5*sqrt(3))--cycle);\ndraw((1,0)--(0,sqrt(3)));\n[/asy] Now we draw in the other two long diagonals.  We have split the hexagon into six equilateral triangles, which are congruent by symmetry.  [asy]\nsize(80);\ndraw((0,0)--(1,0)--(1.5,.5*sqrt(3))--(1,sqrt(3))--(0,sqrt(3))--(-.5,.5*sqrt(3))--cycle);\ndraw((1,0)--(0,sqrt(3))); draw((1.5,.5*sqrt(3))--(-.5,.5*sqrt(3))); draw((1,sqrt(3))--(0,0));\n[/asy] We see that two side lengths make up one long diagonal.  Let the hexagon's side length be $s$, then, its long diagonal has length $2s$ and its perimeter has length $6s$.  The ratio of its long diagonal to its perimeter is hence $\\frac{2s}{6s}=\\boxed{\\frac{1}{3}}$.",
+    "problem_sha256": "b62a6a8193ac5a90cf75814619003c9385ce7185534d929ebf01348e97966a6e"
+  },
+  {
+    "question_id": "prealgebra/test/244",
+    "subject": "prealgebra",
+    "level": "Level 2",
+    "problem": "Compute $0.8 - 0.07$.",
+    "solution": "Calculating, $0.8 - 0.07 = 0.80 - 0.07 = \\boxed{0.73}.$",
+    "problem_sha256": "669bd2d71c60b825e0ea6e6ab005108f8a0cc94688b3d80534d60a657598ae2b"
+  },
+  {
+    "question_id": "counting_and_probability/test/305",
+    "subject": "counting_and_probability",
+    "level": "Level 2",
+    "problem": "What is the simplified value of $\\frac{10! + 11! + 12!}{10! + 11!}$?",
+    "solution": "We do a little factoring, taking advantage of the properties of factorials:\n\\[\\frac{10! + 11! + 12!}{10! + 11!} = \\frac{10!(1+11+11\\cdot 12)}{10!(1+11)} = \\frac{1+11+11\\cdot 12}{12} = \\frac{12 + 11 \\cdot 12}{12} = \\frac{12\\cdot 12}{12} = \\boxed{12}.\\]",
+    "problem_sha256": "e0e45d5fcfef4a5600702a160154007901b8a38346ec7cbd0651e160d5583e09"
+  },
+  {
+    "question_id": "prealgebra/test/814",
+    "subject": "prealgebra",
+    "level": "Level 3",
+    "problem": "A domino consists of two congruent squares placed side by side. The perimeter of the domino is 60 units. What is the area of the domino, in square units?",
+    "solution": "Suppose that the domino's short side measures $l$ units.  Then it's long side measures $2l$ units, and the domino's total perimeter is $6l = 60$.  Thus $l = 10$ and the domino's area is $10\\cdot 20 = \\boxed{200}$ square units.",
+    "problem_sha256": "6c3a8fbe63bcff40764a9294efe3fcfdbe0e1a3f4da617c0e02e0b7e3e124ae5"
+  },
+  {
+    "question_id": "algebra/test/574",
+    "subject": "algebra",
+    "level": "Level 3",
+    "problem": "Simplify $7a^3(3a^2 - a) - 8a(2a - 4)$.",
+    "solution": "Simplifying, we have: \\begin{align*}\n&\\ \\ \\ \\ 7a^3(3a^2 - a) - 8a(2a - 4) \\\\&= 7a^3(3a^2) + 7a^3(-a) - 8a(2a) - 8a(-4) \\\\\n&= \\boxed{21a^5 - 7a^4 - 16a^2 + 32a}.\\end{align*}",
+    "problem_sha256": "216c87769700d04419ba16370a93d8a3f6ffbacce279503e0617af162b3a95d3"
+  },
+  {
+    "question_id": "algebra/test/1035",
+    "subject": "algebra",
+    "level": "Level 5",
+    "problem": "What is the range of the function $$F(x) = |x+1|+|x-5|~?$$Express your answer in interval notation.",
+    "solution": "We have $$F(x) = \\begin{cases}\n-(x+1)-(x-5) &\\text{if }x<-1 \\\\\n(x+1)-(x-5) &\\text{if }-1\\le x<5 \\\\\n(x+1)+(x-5) &\\text{if }x\\ge 5\n\\end{cases}.$$Simplifying, we have $$F(x) = \\begin{cases}\n4-2x &\\text{if }x<-1 \\\\\n6 &\\text{if }-1\\le x<5 \\\\\n2x-4 &\\text{if }x\\ge 5\n\\end{cases}.$$For $x<-1,$ the function $4-2x$ achieves all values in $(6,\\infty),$ and for $x\\ge 5,$ the function $2x-4$ achieves all values in $[6,\\infty).$Thus, the range of $F(x)$ is $\\boxed{[6,\\infty)}.$",
+    "problem_sha256": "e5bd63cf1c1ec58cc2bc8fd618a9c39221a1d95ab78d813e4bf2f25cbe10d04b"
+  }
+]
