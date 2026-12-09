@@ -2,6 +2,8 @@
 
 **Controlled Evidence for the In-Distribution Boundary of LLM Reasoning**
 
+> 中文版：[README.zh-CN.md](README.zh-CN.md)
+
 ## Research problem
 
 In the same base model, same problems, and same token budget, do RLVR and
@@ -62,6 +64,7 @@ falsification + search for an alternative explanation — do not force it.
 ## Repo layout (planned)
 
 - `README.md` — problem definition and kill criterion (this file)
+- `README.zh-CN.md` — Chinese version of the problem definition
 - `experiments/` — smoke-test plans and run logs, one folder per experiment
 - `results/` — Pass@K binning tables and perplexity distributions
 - `notes/` — reading notes for Kim et al. and follow-up work
